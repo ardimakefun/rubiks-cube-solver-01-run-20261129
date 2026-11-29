@@ -6,6 +6,8 @@
 
 A Rubik's Cube solver for the [make.fun bounty](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129): one program (`main.ts`, Node 22) solves a set of 10 scrambled 3×3×3 cubes in a single run, as short as it can in the half-turn metric.
 
+Two-phase search structure follows Kociemba's published algorithm as implemented in cubejs (MIT, Copyright (c) 2013-2017 Petri Lehtinen; (c) 2018 Ludovic Fernandez).
+
 ## How it works
 
 My own implementation of Kociemba's two-phase algorithm, written from scratch in a single file:
